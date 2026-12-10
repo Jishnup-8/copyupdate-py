@@ -7,22 +7,22 @@ import copy
 
 # Shallow copy
 
-org_student = {
-  'name' : 'john' ,
-  'age' : 40 ,
-  'address' : {
-      'city' : 'calicut' ,
-      'pin' : 403820
-  }
+# org_student = {
+#   'name' : 'john' ,
+#   'age' : 40 ,
+#   'address' : {
+#       'city' : 'calicut' ,
+#       'pin' : 403820
+#   }
 
-}
+# }
 
-copy_student = copy.copy(org_student)
-copy_student['name'] = 'raju'
-copy_student['address']['city'] = 'delhi'
+# copy_student = copy.copy(org_student)
+# copy_student['name'] = 'raju'
+# copy_student['address']['city'] = 'delhi'
 
-print(copy_student)
-print(org_student)
+# print(copy_student)
+# print(org_student)
 
 # Deep copy ..
 
@@ -49,6 +49,6 @@ print(org_student)
 # # print(originals_num[2][0])
 # # print(copy_num[2][0])
 
-# print(id(originals_num[2][0]))
-# print(id(copy_num[2][0]))
+print(id(originals_num[2][0]))
+print(id(copy_num[2][0]))
 
